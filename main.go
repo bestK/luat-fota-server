@@ -112,9 +112,14 @@ func main() {
 	if addr == "" {
 		addr = srv.Listen
 	}
+	adminPassword := os.Getenv("ADMIN_PASSWORD")
+	if adminPassword == "" {
+		adminPassword = "admin123"
+	}
 	log.Printf("FOTA server listening on %s", addr)
 	log.Printf("firmware dir: %s", srv.FirmwareAbsDir)
 	log.Printf("admin panel: http://localhost%s/admin", addr)
+	log.Printf("admin password: %s (env ADMIN_PASSWORD)", adminPassword)
 	log.Printf("registered %d firmware entries", len(srv.Firmwares))
 	for _, fw := range srv.Firmwares {
 		log.Printf("  - %s/%s core>=%d app>=%s → %s",
