@@ -58,9 +58,9 @@
 
 | 变量 | 默认值 | 说明 |
 |------|--------|------|
-| `FOTA_LISTEN` | `:8080` | 监听地址 |
-| `ADMIN_PASSWORD` | `admin123` | 管理面板登录密码 |
-| `ADMIN_TOKEN` | 随机生成 | Bearer Token（启动时打印） |
+| `FOTA_LISTEN` | `:8080` | 监听地址，覆盖配置文件中的 `listen` |
+| `ADMIN_PASSWORD` | `admin123` | 管理面板登录密码，生产环境务必修改 |
+| `ADMIN_TOKEN` | 随机生成 | API Bearer Token，未设置时启动自动生成并打印到日志 |
 
 ## 配置文件
 
