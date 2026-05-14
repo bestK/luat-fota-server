@@ -1,0 +1,13 @@
+{
+  "listen": ":8080",
+  "firmware_dir": "firmware",
+  "firmwares": [
+    {
+      "project_key": "ANTBMS_REMOTE",
+      "core_name": "LuatOS-Air_RDA8910_BT_TTS_FLOAT",
+      "core_version": 4032,
+      "app_version": "1.0.2",
+      "filename": "dfota_final_ANTBMS_ANTBMS_20260512092842_103715.bin"
+    }
+  ]
+}

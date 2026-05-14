@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-background: #000000;
+    --color-surface: #0a0a0a;
+    --color-surface-hover: #111111;
+    --color-border: #1f1f1f;
+    --color-border-hover: #333333;
+    --color-text: #ededed;
+    --color-text-secondary: #a1a1a1;
+    --color-text-muted: #666666;
+    --color-primary: #ffffff;
+    --color-danger: #e5484d;
+    --color-danger-hover: #f2555a;
+    --color-success: #45a557;
+    --color-warning: #f5a623;
+    --color-blue: #0070f3;
+}
+
+html { color-scheme: dark; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #555; }
